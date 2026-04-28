@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reservas de Canchas</title>
+  
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <script src="./script.js" defer></script>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>⚽ Canchas</h2>
+    <ul>
+      <li><i class="fa fa-home"></i> Inicio</li>
+      <li><i class="fa fa-futbol"></i> Canchas</li>
+      <li><i class="fa fa-calendar"></i> Reservas</li>
+      <li><i class="fa fa-user"></i> Perfil</li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Header -->
+    <header class="header">
+  <h1>Reserva tu cancha</h1>
+  <div class="user">
+    <i class="fa fa-bell"></i>
+    <span>Hola, <b id="nombreUsuario"></b></span>
+
+    <!-- BOTÓN ADMIN -->
+    <button onclick="irAdmin()">Admin</button>
+
+    <!-- LOGOUT -->
+    <button onclick="logout()">Salir</button>
+  </div>
+</header>
+
+    <!-- Banner -->
+    <section class="banner">
+      <div>
+        <h2>Juega, disfruta, repite</h2>
+        <p>Encuentra la mejor cancha cerca de ti</p>
+        <button>Buscar canchas</button>
+      </div>
+    </section>
+
+    <!-- Cards -->
+    <section class="cards">
+      <h2>Canchas disponibles</h2>
+
+      <div class="card-container">
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/36914533/pexels-photo-36914533.jpeg" alt="">
+          <h3>Cancha Sintética</h3>
+          <p>S/ 60 por hora</p>
+          <button onclick="abrirModal('Cancha Sintética')">Reservar</button>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/37097046/pexels-photo-37097046.jpeg" alt="">
+          <h3>Cancha Techada</h3>
+          <p>S/ 80 por hora</p>
+          <button onclick="abrirModal('Cancha Techada')">Reservar</button>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/20559784/pexels-photo-20559784.jpeg" alt="">
+          <h3>Grass Natural</h3>
+          <p>S/ 70 por hora</p>
+          <button onclick="abrirModal('Grass Natural')">Reservar</button>
+        </div>
+
+      </div>
+    </section>
+
+    <h2>Mis reservas</h2>
+    <ul id="listaReservas"></ul>
+
+  </main>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h2>Reservar cancha</h2>
+
+    <input type="date" id="fecha">
+    <input type="time" id="hora">
+
+    <button onclick="guardarReserva()">Confirmar</button>
+    <button onclick="cerrarModal()">Cancelar</button>
+  </div>
+</div>
+
+</body>
+</html>

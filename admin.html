@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>⚙️ Admin</h2>
+    <ul>
+      <li onclick="irInicio()">🏠 Volver al sistema</li>
+      <li>📋 Reservas</li>
+      <li onclick="logout()">🚪 Cerrar sesión</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <h1>📊 Dashboard Administrativo</h1>
+
+    <!-- TARJETAS -->
+    <div class="dashboard-cards">
+      <div class="card-metric">
+        <h3>Total Reservas</h3>
+        <p id="totalReservas">0</p>
+      </div>
+
+      <div class="card-metric">
+        <h3>Reservas Hoy</h3>
+        <p id="reservasHoy">0</p>
+      </div>
+
+      <div class="card-metric">
+        <h3>Cancha más usada</h3>
+        <p id="canchaTop">-</p>
+      </div>
+    </div>
+
+    <!-- LISTA -->
+    <h2>📋 Todas las reservas</h2>
+    <ul id="listaAdmin"></ul>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
